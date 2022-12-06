@@ -1,0 +1,1 @@
+Welcome to the Journal_de_Bord_semaines_8_15 wiki!![](https://trello.com/1/cards/637fdb7619573c03e0bce0cb/attachments/637fdd5079cf3a01c2de4e3a/download/Capture_d%E2%80%99%C3%A9cran%2C_le_2022-11-24_%C3%A0_16.07.45.png)
